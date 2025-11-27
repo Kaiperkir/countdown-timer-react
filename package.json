@@ -1,0 +1,39 @@
+{
+  "name": "countdown-timer-react",
+  "version": "1.0.0",
+  "description": "React приложение таймера обратного отсчёта - контрольная работа",
+  "author": "Кирилл",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.html",
+  "keywords": [
+    "react",
+    "timer",
+    "countdown",
+    "hooks",
+    "javascript",
+    "education"
+  ],
+  "scripts": {
+    "dev": "python -m http.server 5173",
+    "start": "python -m http.server 5173",
+    "build": "echo 'Production ready - open index.html in browser'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kaiperkir/Countdown timer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kaiperkir/Countdown timer/issues"
+  },
+  "homepage": "https://github.com/Kaiperkir/Countdown timer-react#readme",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

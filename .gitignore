@@ -1,0 +1,48 @@
+# Зависимости и пакетные менеджеры
+node_modules/
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+.env.*.local
+
+# Логи и отладка
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Кэш
+.cache
+.parcel-cache
+.next
+out
+dist
+build
+
+# ОС специфичные
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE временные файлы
+*.sublime-workspace
+*.sublime-project
+
+# Приватная информация
+.env
+.env.prod
+.env.dev
+secrets.json
+api_keys.txt
